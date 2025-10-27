@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Point Mondial - Votre source d'actualités mondiales</title>
+    <meta name="description" content="Restez à jour avec les dernières nouvelles sur Le Point Mondial.">
+    <meta name="keywords" content="akhir akhbar, akhbar l3alam, news, breaking news, world news, actualités, nouvelles du monde">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Merriweather', serif;
+            background-color: #f8f9fa;
+            color: #343a40;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Merriweather', serif;
+            font-weight: 700;
+        }
+        .nav-link {
+             font-family: 'Roboto', sans-serif;
+        }
+        .accent-color {
+            color: #b22222;
+        }
+        .border-accent {
+            border-color: #b22222;
+        }
+        .article-card:hover h3 {
+            color: #b22222;
+        }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-gray-100">
+
+    <div class="container mx-auto px-4">
+
+        <!-- Header -->
+        <header class="py-6 border-b">
+            <div class="flex justify-between items-center">
+                <h1 class="text-4xl font-bold text-gray-800"><a href="index.html">Le Point Mondial</a></h1>
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="world.html" class="nav-link text-gray-600 hover:text-black">Monde</a>
+                    <a href="technology.html" class="nav-link text-gray-600 hover:text-black">Technologie</a>
+                    <a href="sports.html" class="nav-link text-gray-600 hover:text-black">Sport</a>
+                    <a href="business.html" class="nav-link text-gray-600 hover:text-black">Économie</a>
+                    <a href="health.html" class="nav-link text-gray-600 hover:text-black">Santé</a>
+                    <a href="culture.html" class="nav-link text-gray-600 hover:text-black">Culture</a>
+                    <a href="promotions.html" class="nav-link text-white bg-red-800 px-3 py-1 rounded-md hover:bg-red-900">Promotions</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="py-12">
+            <div class="flex flex-col lg:flex-row gap-12">
+                
+                <!-- Articles Section -->
+                <div class="lg:w-3/4">
+                    <h2 class="text-3xl font-bold mb-8 text-gray-800 border-l-4 border-accent pl-4">À la une</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        
+                        <!-- Article Card 1 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md transition-shadow duration-300 hover:shadow-xl article-card">
+                            <a href="secondary/best-gaming-laptops-2025.html">
+                                <img src="https://picsum.photos/600/400?random=1" alt="Ordinateur portable de jeu" class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <span class="text-sm text-gray-500 font-sans">Technologie</span>
+                                    <h3 class="text-xl font-bold mt-2 mb-2 text-gray-900 transition-colors duration-300">Les meilleurs ordinateurs portables de jeu de 2025</h3>
+                                    <p class="text-gray-700">Une analyse approfondie des machines les plus puissantes qui redéfiniront le jeu l'année prochaine.</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Article Card 2 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md transition-shadow duration-300 hover:shadow-xl article-card">
+                            <a href="secondary/moroccan-tourism-future.html">
+                                <img src="https://picsum.photos/600/400?random=2" alt="Maroc" class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <span class="text-sm text-gray-500 font-sans">Économie</span>
+                                    <h3 class="text-xl font-bold mt-2 mb-2 text-gray-900 transition-colors duration-300">L'avenir du tourisme au Maroc</h3>
+                                    <p class="text-gray-700">Comment le Maroc se transforme pour devenir un hub touristique de premier plan, alliant patrimoine et innovation.</p>
+                                </div>
+                            </a>
+                        </div>
+                        
+                        <!-- Article Card 3 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md transition-shadow duration-300 hover:shadow-xl article-card">
+                            <a href="secondary/how-ai-is-changing-jobs.html">
+                                <img src="https://picsum.photos/600/400?random=3" alt="Intelligence Artificielle" class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <span class="text-sm text-gray-500 font-sans">Monde</span>
+                                    <h3 class="text-xl font-bold mt-2 mb-2 text-gray-900 transition-colors duration-300">Comment l'IA transforme le marché du travail</h3>
+                                    <p class="text-gray-700">Une enquête sur l'impact de l'intelligence artificielle sur les professions d'aujourd'hui et de demain.</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Article Card 4 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md transition-shadow duration-300 hover:shadow-xl article-card">
+                            <a href="articles/sports/sample-article-2.html">
+                                <img src="https://picsum.photos/600/400?random=4" alt="eSport" class="w-full h-48 object-cover">
+                                <div class="p-6">
+                                    <span class="text-sm text-gray-500 font-sans">Sport</span>
+                                    <h3 class="text-xl font-bold mt-2 mb-2 text-gray-900 transition-colors duration-300">L'essor de l'eSport : Plus qu'un jeu</h3>
+                                    <p class="text-gray-700">Analyse de la croissance exponentielle du sport électronique et de son impact sur la culture et l'industrie.</p>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="lg:w-1/4">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Restez informé</h3>
+                        <p class="text-gray-700">"Ne manquez rien. Recevez votre dose quotidienne d'actualités mondiales ici même."</p>
+                    </div>
+                </aside>
+
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center py-6 border-t mt-12">
+            <p class="text-gray-600">&copy; 2024 Le Point Mondial – Tous droits réservés</p>
+        </footer>
+
+    </div>
+
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
